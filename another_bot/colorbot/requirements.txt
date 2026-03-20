@@ -1,0 +1,7 @@
+pywin32
+pypiwin32
+opencv-python
+pyautogui
+termcolor
+mss
+numpy

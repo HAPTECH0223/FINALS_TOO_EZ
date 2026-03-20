@@ -1,0 +1,10 @@
+{
+  "sensitivity": 33.00,
+
+  "aim_sens": 0.35,
+  "aim_fov": 320,
+  "aim_ydiff": -70,
+  "aim_conf": 0.1,
+  "aim_boxsize": 640,
+  "aim_model": "./cfg/TheFinals_Healthbar.onnx"
+}
